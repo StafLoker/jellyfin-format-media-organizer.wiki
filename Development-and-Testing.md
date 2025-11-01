@@ -65,3 +65,15 @@ python3 -m jfmo --config ./test_environment/config/jfmo_test_config.json
 ```
 
 Since the test environment uses your current user, you don't need to use `sudo` for testing.
+
+## Extending JFMO
+
+JFMO is built with a modular architecture that makes it easy to extend:
+
+```
+jfmo/
+├── detectors/       # Add new content detection algorithms
+├── processors/      # Add new media processing methods
+├── metadata/        # Add new metadata sources
+└── utils/           # Add new utility functions
+```
